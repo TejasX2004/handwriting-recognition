@@ -1,0 +1,88 @@
+[
+    {
+        "question_number": 1,
+        "score": 4.0,
+        "max_score": 5,
+        "criteria": [
+            {
+                "criterion_id": "q1_c1",
+                "criterion": "Explains that the model fits or learns the training data too closely.",
+                "marks_awarded": 2,
+                "max_marks": 2,
+                "status": "present",
+                "semantic_similarity": 0.492,
+                "keyword_coverage": 1.0,
+                "combined_score": 0.644,
+                "evidence": "Overfitting happens when the model learns the training I examples too closely instead of learning the general pattern."
+            },
+            {
+                "criterion_id": "q1_c2",
+                "criterion": "Explains poor generalization or poor performance on unseen/new data.",
+                "marks_awarded": 1.0,
+                "max_marks": 2,
+                "status": "partial",
+                "semantic_similarity": 0.347,
+                "keyword_coverage": 0.5,
+                "combined_score": 0.393,
+                "evidence": "Overfitting happens when the model learns the training I examples too closely instead of learning the general pattern."
+            },
+            {
+                "criterion_id": "q1_c3",
+                "criterion": "Mentions a valid cause such as excessive model complexity.",
+                "marks_awarded": 1,
+                "max_marks": 1,
+                "status": "present",
+                "semantic_similarity": 0.387,
+                "keyword_coverage": 1.0,
+                "combined_score": 0.571,
+                "evidence": "One reason can be a model which is too complex"
+            }
+        ],
+        "missing_concepts": [],
+        "explanation": "The answer covers all concepts, but 1 criterion is only partially satisfied."
+    },
+    {
+        "question_number": 2,
+        "score": 4,
+        "max_score": 5,
+        "criteria": [
+            {
+                "criterion_id": "q2_c1",
+                "criterion": "Correctly explains precision as the proportion of predicted positives that are actually positive.",
+                "marks_awarded": 2,
+                "max_marks": 2,
+                "status": "present",
+                "semantic_similarity": 0.779,
+                "keyword_coverage": 1.0,
+                "combined_score": 0.845,
+                "evidence": "Precision tells us how many of the samples predicted as positive, are actually positive.'it if useful when false positives are \" costly."
+            },
+            {
+                "criterion_id": "q2_c2",
+                "criterion": "Correctly explains recall as the proportion of actual positives that are correctly identified.",
+                "marks_awarded": 2,
+                "max_marks": 2,
+                "status": "present",
+                "semantic_similarity": 0.538,
+                "keyword_coverage": 0.5,
+                "combined_score": 0.526,
+                "evidence": "Precision tells us how many of the samples predicted as positive, are actually positive.'it if useful when false positives are \" costly."
+            },
+            {
+                "criterion_id": "q2_c3",
+                "criterion": "Provides a valid situation where recall is more important, such as disease screening.",
+                "marks_awarded": 0,
+                "max_marks": 1,
+                "status": "missing",
+                "semantic_similarity": 0.321,
+                "keyword_coverage": 0.0,
+                "combined_score": 0.225,
+                "evidence": "Precision tells us how many of the samples predicted as positive, are actually positive.'it if useful when false positives are \" costly."
+            }
+        ],
+        "missing_concepts": [
+            "Provides a valid situation where recall is more important, such as disease screening."
+        ],
+        "explanation": "2 criteria fully satisfied, 0 partially satisfied, 1 missing."
+    }
+]

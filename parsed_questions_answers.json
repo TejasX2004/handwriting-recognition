@@ -1,0 +1,12 @@
+[
+    {
+        "question_number": 1,
+        "question": "What is overfitting in machine learning? Explain its effect on model generalization and mention one possible cause [5]",
+        "answer": ". Overfitting happens when the model learns the training I examples too closely instead of learning the general pattern. Because of this It may give very good results on training. satalistic pyrisms badly when new unseen storm is given. One reason can be a model which is too complex"
+    },
+    {
+        "question_number": 2,
+        "question": "Explain the difference between precision, and recull. Give one situation while recall is important 163",
+        "answer": "Precision tells us how many of the samples predicted as positive, are actually positive.'it if useful when false positives are \" costly. 0 0"
+    }
+]
