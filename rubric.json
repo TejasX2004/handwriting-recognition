@@ -1,0 +1,291 @@
+{
+  "exam_metadata": {
+    "subject": "Machine Learning",
+    "title": "AI/ML Handwritten Answer Evaluation Demo",
+    "total_marks": 25,
+    "num_questions": 5,
+    "source_type": "Self-created handwritten answer sheet",
+    "source_description": "Handwritten sample created specifically for demonstrating OCR, question segmentation, semantic scoring and confidence-aware human review."
+  },
+
+  "questions": [
+    {
+      "question_no": 1,
+      "question": "What is overfitting in machine learning? Explain its effect on model generalization and mention one possible cause.",
+      "max_marks": 5,
+
+      "reference_answer": "Overfitting occurs when a machine learning model fits the training data too closely, including noise or specific examples, and therefore performs poorly on unseen data. It is associated with poor generalization and can occur when the model is unnecessarily complex relative to the available data.",
+
+      "rubric": [
+        {
+          "id": "q1_c1",
+          "criterion": "Explains that the model fits or learns the training data too closely.",
+          "max_marks": 2,
+          "keywords": [
+            "training data",
+            "training examples",
+            "memorize",
+            "fits too closely"
+          ]
+        },
+        {
+          "id": "q1_c2",
+          "criterion": "Explains poor generalization or poor performance on unseen/new data.",
+          "max_marks": 2,
+          "keywords": [
+            "unseen data",
+            "new data",
+            "generalization",
+            "test data"
+          ]
+        },
+        {
+          "id": "q1_c3",
+          "criterion": "Mentions a valid cause such as excessive model complexity.",
+          "max_marks": 1,
+          "keywords": [
+            "complex model",
+            "model complexity",
+            "too complex",
+            "high complexity"
+          ]
+        }
+      ]
+    },
+
+    {
+      "question_no": 2,
+      "question": "Explain the difference between precision and recall. Give one situation where recall is more important.",
+      "max_marks": 5,
+
+      "reference_answer": "Precision measures the proportion of predicted positive cases that are actually positive, while recall measures the proportion of actual positive cases that are correctly identified. Recall is especially important in situations such as disease screening, where missing a positive case can be costly.",
+
+      "rubric": [
+        {
+          "id": "q2_c1",
+          "criterion": "Correctly explains precision as the proportion of predicted positives that are actually positive.",
+          "max_marks": 2,
+          "keywords": [
+            "predicted positive",
+            "actually positive",
+            "false positive",
+            "precision"
+          ]
+        },
+        {
+          "id": "q2_c2",
+          "criterion": "Correctly explains recall as the proportion of actual positives that are correctly identified.",
+          "max_marks": 2,
+          "keywords": [
+            "actual positive",
+            "correctly identified",
+            "false negative",
+            "recall"
+          ]
+        },
+        {
+          "id": "q2_c3",
+          "criterion": "Provides a valid situation where recall is more important, such as disease screening.",
+          "max_marks": 1,
+          "keywords": [
+            "disease",
+            "cancer",
+            "medical screening",
+            "fraud",
+            "safety"
+          ]
+        }
+      ]
+    },
+
+    {
+      "question_no": 3,
+      "question": "Explain the basic working of a Convolutional Neural Network (CNN). Draw a simple CNN architecture.",
+      "max_marks": 5,
+
+      "reference_answer": "A CNN processes image data using convolutional filters to learn spatial features. Activation functions such as ReLU introduce non-linearity, pooling can reduce spatial dimensions, and later layers use the extracted features for classification or another prediction task.",
+
+      "rubric": [
+        {
+          "id": "q3_c1",
+          "criterion": "Explains convolution or filters as a mechanism for extracting visual features.",
+          "max_marks": 2,
+          "keywords": [
+            "convolution",
+            "filter",
+            "feature extraction",
+            "edges",
+            "patterns"
+          ]
+        },
+        {
+          "id": "q3_c2",
+          "criterion": "Explains pooling or spatial downsampling.",
+          "max_marks": 1,
+          "keywords": [
+            "pooling",
+            "downsampling",
+            "reduce size",
+            "feature map"
+          ]
+        },
+        {
+          "id": "q3_c3",
+          "criterion": "Explains that later layers use extracted features for classification or prediction.",
+          "max_marks": 1,
+          "keywords": [
+            "fully connected",
+            "classification",
+            "prediction",
+            "output"
+          ]
+        },
+        {
+          "id": "q3_c4",
+          "criterion": "Provides a reasonable CNN architecture diagram showing a meaningful processing flow.",
+          "max_marks": 1,
+          "keywords": [
+            "diagram",
+            "architecture"
+          ]
+        }
+      ],
+
+      "diagram_handling": {
+        "expected": true,
+        "type": "cnn_architecture",
+        "semantic_interpretation": false,
+        "description": "The diagram should be preserved as a visual region. The prototype detects and records the diagram but does not claim full visual semantic understanding."
+      }
+    },
+
+    {
+      "question_no": 4,
+      "question": "Explain how gradient descent is used to minimize the loss function in machine learning.",
+      "max_marks": 5,
+
+      "reference_answer": "Gradient descent is an optimization algorithm used to minimize a model's loss function. It calculates the gradient of the loss with respect to the model parameters and updates the parameters in the opposite direction of the gradient. The learning rate controls the size of each update.",
+
+      "rubric": [
+        {
+          "id": "q4_c1",
+          "criterion": "Explains that gradient descent is used to minimize or reduce the loss function.",
+          "max_marks": 1,
+          "keywords": [
+            "minimize loss",
+            "reduce loss",
+            "loss function",
+            "optimization"
+          ]
+        },
+        {
+          "id": "q4_c2",
+          "criterion": "Explains that the gradient describes how the loss changes with respect to model parameters.",
+          "max_marks": 2,
+          "keywords": [
+            "gradient",
+            "slope",
+            "parameters",
+            "loss changes"
+          ]
+        },
+        {
+          "id": "q4_c3",
+          "criterion": "Explains that parameters are updated in the opposite direction of the gradient.",
+          "max_marks": 1,
+          "keywords": [
+            "update",
+            "opposite direction",
+            "gradient descent",
+            "weights"
+          ]
+        },
+        {
+          "id": "q4_c4",
+          "criterion": "Explains the role of the learning rate.",
+          "max_marks": 1,
+          "keywords": [
+            "learning rate",
+            "step size",
+            "update size"
+          ]
+        }
+      ],
+
+      "cross_page_handling": {
+        "expected": true,
+        "pages": [
+          2,
+          3
+        ],
+        "description": "The answer begins on page 2 and continues on page 3. Both portions should be merged into a single Q4 answer."
+      }
+    },
+
+    {
+      "question_no": 5,
+      "question": "What is a confusion matrix? Explain TP, TN, FP and FN and their significance in classification.",
+      "max_marks": 5,
+
+      "reference_answer": "A confusion matrix summarizes the outcomes of a classification model by comparing predicted classes with actual classes. True Positive means a positive case is correctly predicted as positive. True Negative means a negative case is correctly predicted as negative. False Positive means a negative case is incorrectly predicted as positive. False Negative means a positive case is incorrectly predicted as negative.",
+
+      "rubric": [
+        {
+          "id": "q5_c1",
+          "criterion": "Defines a confusion matrix as a representation of predicted versus actual classification outcomes.",
+          "max_marks": 1,
+          "keywords": [
+            "classification",
+            "actual",
+            "predicted",
+            "matrix"
+          ]
+        },
+        {
+          "id": "q5_c2",
+          "criterion": "Correctly explains True Positive as an actual positive predicted as positive.",
+          "max_marks": 1,
+          "keywords": [
+            "true positive",
+            "TP",
+            "actual positive",
+            "predicted positive"
+          ]
+        },
+        {
+          "id": "q5_c3",
+          "criterion": "Correctly explains True Negative as an actual negative predicted as negative.",
+          "max_marks": 1,
+          "keywords": [
+            "true negative",
+            "TN",
+            "actual negative",
+            "predicted negative"
+          ]
+        },
+        {
+          "id": "q5_c4",
+          "criterion": "Correctly explains False Positive as an actual negative predicted as positive.",
+          "max_marks": 1,
+          "keywords": [
+            "false positive",
+            "FP",
+            "actual negative",
+            "predicted positive"
+          ]
+        },
+        {
+          "id": "q5_c5",
+          "criterion": "Correctly explains False Negative as an actual positive predicted as negative.",
+          "max_marks": 1,
+          "keywords": [
+            "false negative",
+            "FN",
+            "actual positive",
+            "predicted negative"
+          ]
+        }
+      ]
+    }
+  ]
+}
